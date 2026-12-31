@@ -7,7 +7,7 @@ Windows 화면 영역 OCR과 다중 TTS 음성(32비트 SAPI5 / NeoSpeech / Natu
 ## 다운로드
 
 - 릴리스 페이지: [GitHub Releases (v1.3.0)](https://github.com/j1chju69/ScOCRTTS/releases/tag/v1.3.0)
-- 직접 다운로드: [screen_ocr_tts.exe (Windows 32-bit, 8.95 MB)](https://github.com/j1chju69/ScOCRTTS/releases/download/v1.3.0/screen_ocr_tts.exe)
+- 직접 다운로드: [screen_ocr_tts.exe (Windows 32-bit, 3.12 MB)](https://github.com/j1chju69/ScOCRTTS/releases/download/v1.3.0/screen_ocr_tts.exe)
 
 > 32비트 SAPI5 음성(`VW Junwoo`, `VW Yumi` 등) 호환을 위해 `i686-pc-windows-msvc` / `LARGE_ADDRESS_AWARE` 포터블 실행 파일로 제공됩니다.
 
