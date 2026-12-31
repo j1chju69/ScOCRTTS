@@ -4,6 +4,19 @@
 
 Windows 화면 영역 OCR과 다중 TTS 음성(32비트 SAPI5 / NeoSpeech / Natural / Online / OneCore)을 결합한 Rust(`egui`/`eframe`) 기반 데스크톱 리더 애플리케이션입니다.
 
+## 다운로드
+
+- 릴리스 페이지: [GitHub Releases (v1.3.0)](https://github.com/j1chju69/ScOCRTTS/releases/tag/v1.3.0)
+- 직접 다운로드: [screen_ocr_tts.exe (Windows 32-bit, 8.95 MB)](https://github.com/j1chju69/ScOCRTTS/releases/download/v1.3.0/screen_ocr_tts.exe)
+
+> 32비트 SAPI5 음성(`VW Junwoo`, `VW Yumi` 등) 호환을 위해 `i686-pc-windows-msvc` / `LARGE_ADDRESS_AWARE` 포터블 실행 파일로 제공됩니다.
+
+## 스크린샷
+
+| 다크 모드 (Dark Mode) | 라이트 모드 (Light Mode) |
+| :---: | :---: |
+| ![ScOCRTTS Dark Mode](docs/preview_dark.png) | ![ScOCRTTS Light Mode](docs/preview_light.png) |
+
 ## 주요 기능
 
 - **멀티모니터 화면 영역 캡처 및 OCR (`Ctrl+Shift+S`)**: 듀얼/트리플 확장 데스크탑 전체 영역을 캡처(음수 좌표·타일 분할 지원)하고 Windows 내장 OCR로 즉시 텍스트를 추출합니다.
