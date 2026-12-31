@@ -1,0 +1,9 @@
+/target/
+**/*.rs.bk
+*.pdb
+ScOCRTTS.ini
+*.wav
+*.mp3
+*.flac
+.DS_Store
+Thumbs.db
